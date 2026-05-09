@@ -1,0 +1,1 @@
+La lógica de predicados es una rama de la inteligencia artificial y la lógica matemática que utiliza predicados, variables y cuantificadores para representar conocimiento y realizar inferencias.
